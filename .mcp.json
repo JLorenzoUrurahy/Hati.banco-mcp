@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "banco": {
+      "type": "http",
+      "url": "https://api.mcp.ai/banco"
+    }
+  }
+}

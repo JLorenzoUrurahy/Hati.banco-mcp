@@ -30,6 +30,7 @@ Resumindo:
 | Cliente | URL | Auth |
 |---|---|---|
 | Claude Desktop | `https://api.mcp.ai/banco` | OAuth 2.1 (auto) ou agent-auth |
+| Claude Code (CLI) | `https://api.mcp.ai/banco` | OAuth 2.1 (auto) ou agent-auth |
 | Cursor | `https://api.mcp.ai/banco` | OAuth 2.1 (auto) ou agent-auth |
 | VS Code (Copilot) | `https://api.mcp.ai/banco` | OAuth 2.1 (auto) ou agent-auth |
 | Outros (Continue, Cline, etc.) | `https://api.mcp.ai/banco` | OAuth 2.1 (auto) ou agent-auth |
