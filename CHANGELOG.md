@@ -4,6 +4,10 @@ Todas as mudanças relevantes do Banco MCP ficam aqui. Segue [Keep a Changelog](
 
 ## [Unreleased]
 
+### Adicionado
+- Suporte documentado a **Claude Code (CLI)**: instruções `claude mcp add`, manifesto [`manifests/claude_code.json`](manifests/claude_code.json) e um [`.mcp.json`](.mcp.json) na raiz do repo pra auto-detecção de escopo de projeto
+- READMEs (PT/EN), `INSTALL.md` e `docs/instalacao.md` atualizados com a seção Claude Code
+
 ## [0.1.0] — 2026-05-12
 
 ### Adicionado

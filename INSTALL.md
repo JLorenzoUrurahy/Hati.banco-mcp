@@ -89,6 +89,29 @@ Ou crie `.vscode/mcp.json`:
 }
 ```
 
+## Claude Code (CLI)
+
+```bash
+claude mcp add --transport http banco https://api.mcp.ai/banco
+```
+
+Isso registra o servidor no escopo de usuário (disponível em todos os projetos). Pra escopo de projeto (só esse repositório), use `-s project` — que é o mesmo efeito de ter o [`.mcp.json`](.mcp.json) da raiz deste repo: ao rodar `claude` dentro da pasta, o Claude Code detecta o servidor automaticamente e pede aprovação na primeira vez.
+
+Ou cole manualmente em `.mcp.json` (projeto) ou `~/.claude.json` (usuário, dentro de `mcpServers`):
+
+```json
+{
+  "mcpServers": {
+    "banco": {
+      "type": "http",
+      "url": "https://api.mcp.ai/banco"
+    }
+  }
+}
+```
+
+Confira a instalação com `/mcp` dentro do Claude Code. Pra ativar a skill que orquestra as 13 tools automaticamente, veja [skills/banco-mcp/SKILL.md](skills/banco-mcp/SKILL.md) — instale com `npx skills add douglac/banco-mcp -a claude-code` ou `cp -r skills/banco-mcp ~/.claude/skills/`.
+
 ---
 
 ## Como funciona a autenticação
@@ -176,6 +199,7 @@ https://api.mcp.ai/banco
 ### Clientes confirmados
 
 - **Claude Web** + **Claude Desktop** (via `claude.ai/customize/connectors`)
+- **Claude Code** (CLI — `claude mcp add` ou `.mcp.json`)
 - **Cursor** (deeplink `cursor://`)
 - **VS Code** com GitHub Copilot Chat (deeplink `vscode:mcp/install`)
 - **ChatGPT** com MCP connectors (passe a URL na UI de connectors)

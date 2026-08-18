@@ -1,0 +1,9 @@
+{
+  "_comment": "Instale via CLI: 'claude mcp add --transport http banco https://api.mcp.ai/banco' (escopo padrão: user). Pra escopo de projeto use '-s project' (equivale a ter este bloco em .mcp.json na raiz do repo — este repositório já vem com um). Confira com '/mcp' dentro do Claude Code. Se o cliente suportar OAuth 2.1, o browser abre automaticamente na primeira chamada; senão, o agente pede o fluxo agent-auth (veja INSTALL.md).",
+  "mcpServers": {
+    "banco": {
+      "type": "http",
+      "url": "https://api.mcp.ai/banco"
+    }
+  }
+}

@@ -40,6 +40,14 @@ This link opens the "Add custom connector" modal with **name** (`Banco MCP`) and
 
 [➕ Install Banco MCP in VS Code](vscode:mcp/install?name=banco&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.mcp.ai%2Fbanco%22%7D)
 
+### Claude Code (CLI)
+
+```bash
+claude mcp add --transport http banco https://api.mcp.ai/banco
+```
+
+Or clone this repo: the root [`.mcp.json`](.mcp.json) is already configured — running `claude` inside the folder detects the server and asks for approval the first time. Check with `/mcp` afterwards.
+
 ### ChatGPT, Manus, OpenClaw and 40+ other clients
 
 Banco MCP works in any MCP client that supports **MCP over HTTP**. The server URL is always:
